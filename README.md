@@ -1,8 +1,8 @@
 # site-trabalho
-Site da empresa fictícia Genm Corp, inspirado em interfaces de lojas de jogos como Steam e Friv, feito com HTML, CSS e JavaScript.
+Site da empresa de jogos Genm Corp, inspirado em interfaces de lojas de jogos como Steam e Friv, feito com HTML, CSS e JavaScript.
 # Genm Corp Games
 
-Este é um projeto de site fictício inspirado na Genm Corp (Kamen Rider Ex-Aid) e em interfaces de lojas de jogos como Steam e Friv.
+Este é um projeto de site inspirado na Genm Corp e em interfaces de lojas de jogos como Steam, Gamebanana e Friv.
 
 ## Sobre o Projeto
 
