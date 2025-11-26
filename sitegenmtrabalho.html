@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>GenM</title>
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/kamenrider/images/7/71/Genm_Corp_Logo.png">
+  <link rel="shortcut icon" href="https://static.wikia.nocookie.net/kamenrider/images/7/71/Genm_Corp_Logo.png" type="png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&display=swap" rel="stylesheet">
+  <style>
+    body {
+  background: radial-gradient(circle at top, #050a20, #02010a);
+  color: #f8f8ff;
+  font-family: 'DM Serif Text', serif;
+}
+
+    .carousel {
+      width: 100%;
+      max-width: 900px;
+      margin: 40px auto;
+      overflow: hidden;
+      border-radius: 16px;
+      background-color: #0f172a;
+      padding: 20px 0;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .game {
+      min-width: 100%;
+      text-align: center;
+    }
+
+    .game img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      background-color: #1e293b;
+    }
+
+    .game h3 {
+      margin-top: 12px;
+      font-size: 20px;
+    }
+
+    .dots {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: #555;
+      border-radius: 50%;
+      margin: 0 5px;
+    }
+
+    .dot.active {
+      background: white;
+    }
+
+  .app-layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 230px;
+  background: linear-gradient(180deg, #02010a, #050015);
+  min-height: 100vh;
+  padding: 20px;
+  box-shadow: 4px 0px 30px rgba(122, 12, 255, 0.3);
+  border-right: 2px solid rgba(255, 0, 119, 0.2);
+}
+
+.sidebar h2 {
+  color: #ff0077;
+  text-shadow: 0 0 12px rgba(255, 0, 119, 0.7);
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: #c8c6ff;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: rgba(122, 12, 255, 0.05);
+  transition: 0.2s ease-in-out;
+  border: 1px solid rgba(122, 12, 255, 0.15);
+}
+
+.sidebar a:hover {
+  background: rgba(255, 0, 119, 0.15);
+  box-shadow: 0 0 12px rgba(255, 0, 119, 0.4);
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+/* grid */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 18px;
+  padding: 20px;
+}
+
+.grid-game {
+  background: linear-gradient(180deg, #050015, #02010a);
+  padding: 12px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid rgba(122, 12, 255, 0.2);
+  box-shadow: 0 0 10px rgba(122, 12, 255, 0.3);
+  transition: 0.2s ease;
+}
+
+.grid-game:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 0, 119, 0.5);
+}
+
+.grid-game img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 8px;
+}
+  </style>
+</head>
+<body>
+    <div class="app-layout">
+
+  <aside class="sidebar">
+    <h2>🎮 GenM</h2>
+
+    <a href="#">🏠 Início</a>
+    <a href="#">🔥 Populares</a>
+    <a href="#">🆕 Novidades</a>
+    <a href="#">🛒 Loja</a>
+    <a href="#">📚 Biblioteca</a>
+    <a href="#">⚙️ Configurações</a>
+  </aside>
+
+  <main class="main-content">
+<h1 style="text-align: center;">🔥POPULARES</h1>
+  <div class="carousel">
+    <div class="carousel-track">
+
+      <div class="game">
+        <img src="https://static.wikia.nocookie.net/kamenrider/images/b/b6/Mighty_Action_X_Title_Screen.png/revision/latest/scale-to-width-down/1920?cb=20170613102056" alt="Mighty Action X">
+        <h3>Mighty Action X</h3>
+      </div>
+
+      <div class="game">
+        <img src="https://static.wikia.nocookie.net/kamenrider/images/7/79/Taddle_Quest_Title_Screen.png/revision/latest/scale-to-width-down/1920?cb=20170613103550" alt="Taddle Quest">
+        <h3>Taddle QuesT</h3>
+      </div>
+
+      <div class="game">
+        <img src="https://static.wikia.nocookie.net/kamenrider/images/0/0a/Bang_Bang_Shooting_Title_Screen.png/revision/latest/scale-to-width-down/1920?cb=20170614025411" alt="BANG BANG SHOOTING">
+        <h3>BANG BANG SHooTING</h3>
+      </div>
+
+      <div class="game">
+        <img src="https://static.wikia.nocookie.net/kamenrider/images/e/e0/Bakusou_Bike_Title_Screen.png/revision/latest/scale-to-width-down/985?cb=20170614025753" alt="Bakusou Bike">
+        <h3>Bakusou Bike</h3>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="dots" id="dots"></div>
+
+  <script>
+    const track = document.querySelector('.carousel-track');
+    const games = document.querySelectorAll('.game');
+    const dotsContainer = document.getElementById('dots');
+
+    let index = 0;
+
+    //bolinhas legais hihi
+    games.forEach((_, i) => {
+      const dot = document.createElement('span');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dotsContainer.appendChild(dot);
+    });
+
+    const dots = document.querySelectorAll('.dot');
+
+    function updateCarousel() {
+      track.style.transform = `translateX(-${index * 100}%)`;
+
+      dots.forEach(dot => dot.classList.remove('active'));
+      dots[index].classList.add('active');
+    }
+
+    function moveCarousel() {
+      index++;
+
+      if (index >= games.length) {
+        index = 0;
+      }
+
+      updateCarousel();
+    }
+
+    setInterval(moveCarousel, 3000);
+  </script>
+<section>
+  <h2 class="section-title">Mais títulos</h2>
+
+  <div class="game-grid">
+
+    <div class="grid-game">
+      <img src="https://static.wikia.nocookie.net/kamenrider/images/8/88/Taddle_Legacy_Title.png/revision/latest?cb=20171220120645">
+      <p>Taddle Legacy</p>
+    </div>
+
+    <div class="grid-game">
+      <img src="https://static.wikia.nocookie.net/kamenrider/images/9/91/DZ_Start_Screen.png/revision/latest?cb=20180401133327">
+      <p>Dangerous Zombie</p>
+    </div>
+
+    <div class="grid-game">
+      <img src="https://static.wikia.nocookie.net/kamenrider/images/4/45/DRMFB_Start_Screen.png/revision/latest/scale-to-width-down/985?cb=20170530140547">
+      <p>DoReMiFa BEAT</p>
+    </div>
+
+    <div class="grid-game">
+      <img src="https://static.wikia.nocookie.net/kamenrider/images/e/eb/DKHZ_Title.png/revision/latest/scale-to-width-down/954?cb=20170610153014">
+      <p>DRAGO KNIGHT HUNTER Z</p>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
